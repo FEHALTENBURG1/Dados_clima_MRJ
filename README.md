@@ -1,4 +1,4 @@
-# Data lake do município do Rio de Janeiro: mortalidade (SIM) e clima
+# Data Lake do município do Rio de Janeiro: mortalidade (SIM) e clima
 
 Este repositório guarda, em um só lugar e versionado com commits, os bancos de dados do município do Rio de Janeiro (código IBGE 330455) usados nas análises de mortalidade e calor. Os dados ficam na pasta `datalake/`. O catálogo, com número de linhas, período e colunas de cada conjunto, está em [`datalake/CATALOGO.md`](datalake/CATALOGO.md) e é gerado a cada atualização.
 
